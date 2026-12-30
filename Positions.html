@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Positions</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+      #cnt {
+        border: 2px solid black;
+        height: 500px;
+        width: 500px;
+      }
+
+      .box {
+        height: 100px;
+        width: 100px;
+        border: 4px solid;
+      }
+
+      #static {
+        border-color: blue;
+        position: static;
+      }
+
+      #relative {
+        border-color: blueviolet;
+        position: relative;
+        left: 300px;
+        bottom: 100px;
+      }
+
+      #absolute {
+        border-color: brown;
+        position: absolute;
+        top: 50px;
+        left: 200px;
+    }
+
+      #fixed {
+        border-color: burlywood;
+        position: fixed;
+        top: 200px;
+        left: 200px;
+      }
+
+      #sticky {
+        border-color: cadetblue;
+        position:sticky;
+        top: 400px;
+        left: 350px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="cnt">
+      <div class="box" id="static">static</div>
+      <div class="box" id="relative">relative</div>
+      <div class="box" id="absolute">absolute</div>
+      <div class="box" id="fixed">fixed</div>
+      <div class="box" id="sticky">sticky</div>
+    </div>
+  </body>
+</html>

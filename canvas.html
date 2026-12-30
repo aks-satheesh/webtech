@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Canvas</title>
+  </head>
+  <body>
+    <canvas
+      id="myCanvas"
+      height="150px"
+      width="300px"
+      style="border: 1px solid #000000"
+    ></canvas>
+
+    <script>
+      const canvas = document.getElementById("myCanvas");
+      const cxt = canvas.getContext("2d");
+      // cxt.fillStyle="red";
+      // cxt.fillRect(0, 0, 150, 75);
+
+      cxt.beginPath();
+      cxt.moveTo(0, 0);
+      cxt.lineTo(600, 300);
+      cxt.lineWidth = 10;
+      cxt.strokeStyle = "red";
+      cxt.stroke();
+    </script>
+  </body>
+</html>
+
+<!-- 
+The canvas element is used to draw graphics on a web page. This is only a container, you must need script to actually draw the graphics.
+
+By default canvas size is 300px (width) X 150px (height).
+By default canvas has no content and no border.
+
+Canvas is a pixel-based drawing area.
+JavaScript is used to draw shapes, images, and animations.
+-->

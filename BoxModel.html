@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Box Model</title>
+    <style>
+      *,
+      *::before,
+      *::after {
+        margin: 0;
+        padding: 0;
+      }
+
+      .box {
+        width: 200px;
+        padding: 20px;
+        border: 10px solid black;
+        margin: 20px 10px;
+      }
+
+      .a {
+        margin-bottom: 30px;
+      }
+
+      .b {
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box a">Hello</div>
+    <div class="box b">Hello</div>
+  </body>
+</html>

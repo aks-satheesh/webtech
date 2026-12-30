@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gradient</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      .gradient {
+        height: 500px;
+        width: 500px;
+        border: 2px solid black;
+      }
+
+      .linear {
+        background: linear-gradient(to right, red, orange, yellow, green, blue);
+      }
+
+      .radial {
+        background: radial-gradient(
+          circle at 20% 10%,
+          red,
+          blue,
+          orange,
+          black
+        );
+      }
+
+      .conic {
+        background: conic-gradient(
+          from 60deg,
+          red,
+          yellow,
+          green,
+          blue,
+          orange
+        );
+      }
+
+      /* .overlay {
+        background: linear-gradient(rgba(0, 0, 0, 0.6) rgba(0, 0, 0, 0.1));
+      } */
+    </style>
+  </head>
+  <body>
+    <div class="gradient linear"></div>
+    <div class="gradient radial"></div>
+    <div class="gradient conic"></div>
+    <!-- <div class="gradient overlay"></div> -->
+  </body>
+</html>

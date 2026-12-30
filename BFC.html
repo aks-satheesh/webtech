@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BFC</title>
+    <style>
+      .parent {
+        background: rgb(32, 111, 137);
+        display: flow-root; /*Created BFC*/
+      }
+
+      .child {
+        width: 200px;
+        height: 100px;
+        background: coral;
+        float: left;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="parent">
+      <div class="child">Child element</div>
+    </div>
+  </body>
+</html>
